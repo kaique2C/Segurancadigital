@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500" role="img" aria-labelledby="title desc">
+<title id="title">Pessoa idosa usando celular com segurança</title>
+<desc id="desc">Ilustração amigável de uma pessoa idosa sorrindo enquanto usa um celular, acompanhada por um escudo de proteção.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCEFF8"/><stop offset="1" stop-color="#F4F9FC"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2D7FA8"/><stop offset="1" stop-color="#173B57"/></linearGradient>
+</defs>
+<circle cx="305" cy="250" r="220" fill="url(#bg)"/>
+<circle cx="112" cy="111" r="22" fill="#FFD166" opacity=".9"/><circle cx="500" cy="350" r="14" fill="#FFD166"/>
+<path d="M172 421c10-87 64-131 142-131s133 44 143 131" fill="url(#shirt)"/>
+<path d="M254 302c5 34 27 58 60 58s55-24 60-58" fill="#E7B895"/>
+<path d="M231 179c0-73 39-111 88-111 63 0 95 46 95 113v49c0 68-43 112-96 112-51 0-87-43-87-108z" fill="#E8BE9D"/>
+<path d="M228 184c-12-77 26-135 95-135 65 0 104 49 95 128-15-10-30-29-39-53-27 28-78 43-151 37z" fill="#DDE4E8"/>
+<path d="M234 181c-10-61 19-111 73-122-39 29-43 69-36 99zM383 143c24 19 33 40 34 71 14-71-11-127-57-145 20 19 25 43 23 74z" fill="#C3CED5"/>
+<path d="M267 202q16-13 31 0M333 202q16-13 31 0" fill="none" stroke="#6A5146" stroke-width="5" stroke-linecap="round"/>
+<path d="M299 228q10 8 20 0" fill="none" stroke="#B77C6B" stroke-width="4" stroke-linecap="round"/>
+<path d="M284 258q29 25 58 0" fill="none" stroke="#9D514D" stroke-width="5" stroke-linecap="round"/>
+<circle cx="258" cy="227" r="15" fill="none" stroke="#6B8798" stroke-width="5"/><circle cx="371" cy="227" r="15" fill="none" stroke="#6B8798" stroke-width="5"/><path d="M273 226h83" stroke="#6B8798" stroke-width="4"/>
+<path d="M212 342q-45 25-40 65 4 30 43 22l87-32-20-53z" fill="#E8BE9D"/>
+<path d="M400 340q48 21 51 64 3 27-35 27l-83-34 18-52z" fill="#E8BE9D"/>
+<rect x="350" y="310" width="75" height="118" rx="12" transform="rotate(-12 350 310)" fill="#173B57"/>
+<rect x="357" y="318" width="61" height="96" rx="6" transform="rotate(-12 357 318)" fill="#EAF4FA"/>
+<circle cx="389" cy="420" r="4" fill="#A7C2D2"/>
+<path d="M483 102l58 23v48c0 48-30 78-58 91-28-13-58-43-58-91v-48z" fill="#246B91"/>
+<path d="M483 119l42 17v37c0 34-20 58-42 70-22-12-42-36-42-70v-37z" fill="#EAF4FA"/>
+<path d="M461 172l15 15 31-34" fill="none" stroke="#246B91" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M135 345l10 18 20 3-15 14 4 20-19-10-18 10 4-20-15-14 20-3z" fill="#FFD166" opacity=".9"/>
+</svg>

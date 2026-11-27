@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda a identificar golpes digitais, proteger seus dados e navegar na internet com tranquilidade.">
+  <meta name="theme-color" content="#173B57">
+  <title>Segurança Digital para a Melhor Idade</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Segurança Digital - página inicial">
+        <span class="brand-mark" aria-hidden="true">🛡️</span>
+        <span><strong>Segurança Digital</strong><small>Informação que protege</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menu">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#golpes">Golpes digitais</a>
+        <a href="#dicas">Dicas de segurança</a>
+        <a href="#direitos">Seus direitos</a>
+        <a href="#sobre">Sobre o projeto</a>
+      </nav>
+      <button class="access-open" id="accessOpen" aria-expanded="false" aria-controls="accessPanel">Acessibilidade <span aria-hidden="true">⚙</span></button>
+    </div>
+    <div class="access-panel container" id="accessPanel" hidden aria-label="Opções de acessibilidade">
+      <div class="access-heading"><strong>Personalize sua leitura</strong><button class="icon-button" id="accessClose" aria-label="Fechar acessibilidade">✕</button></div>
+      <div class="access-controls">
+        <div class="control-group"><span>Tamanho do texto</span><button id="fontDown" aria-label="Diminuir fonte">A−</button><button id="fontUp" aria-label="Aumentar fonte">A+</button></div>
+        <div class="control-group"><span>Leitura em voz alta</span><button id="readStart">▶ Ler</button><button id="readPause">Ⅱ Pausar</button><button id="readResume">Continuar</button><button id="readStop">■ Parar</button></div>
+        <div class="control-group"><span>Visual</span><button id="contrastToggle" aria-pressed="false">Alto contraste</button><button id="focusToggle" aria-pressed="false">Destacar foco</button><button id="resetAccess">Restaurar</button></div>
+      </div>
+      <p class="access-note" id="speechStatus" aria-live="polite">A leitura em voz alta utiliza os recursos disponíveis no seu navegador.</p>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">INFORMAÇÃO É PROTEÇÃO</span>
+          <h1>Internet segura começa com <span>informação!</span></h1>
+          <p>Aprenda a identificar golpes, proteger seus dados e navegar com tranquilidade. Estamos aqui para ajudar você!</p>
+          <div class="hero-actions">
+            <button class="button button-danger button-large" data-open-emergency>🆘 Preciso de Ajuda Agora</button>
+            <a class="button button-primary button-large" href="#dicas">Aprender a me proteger <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="trust-note"><span aria-hidden="true">✓</span> Conteúdo simples, gratuito e feito para orientar você.</div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/idoso-seguranca.svg" alt="Ilustração de uma pessoa idosa usando um celular com segurança, ao lado de um escudo de proteção.">
+          <div class="floating-tip"><span aria-hidden="true">💡</span><span><strong>Na dúvida, pare.</strong><small>Não clique antes de conferir.</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-alert">
+      <div class="container alert-inner"><span class="alert-icon" aria-hidden="true">!</span><p><strong>Desconfie da pressa.</strong> Golpistas costumam criar urgência para você agir sem pensar. Respire, confira e peça ajuda se precisar.</p><a href="#golpes">Conheça os golpes <span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <section class="section" id="golpes">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">FIQUE ATENTO</span><h2>Conheça os golpes mais comuns</h2><p>Veja como essas armadilhas funcionam e o que você pode fazer para se proteger.</p></div>
+        <div class="card-grid scam-grid" id="scamGrid"></div>
+      </div>
+    </section>
+
+    <section class="emergency-banner">
+      <div class="container emergency-inner"><div><span class="eyebrow light">ACONTECEU COM VOCÊ?</span><h2>Você não precisa resolver isso sozinho.</h2><p>Se suspeita que caiu em um golpe, interrompa o contato e veja os primeiros passos.</p></div><button class="button button-light button-large" data-open-emergency>Ver orientações de emergência</button></div>
+    </section>
+
+    <section class="section section-soft" id="dicas">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">PEQUENOS CUIDADOS, GRANDE PROTEÇÃO</span><h2>Dicas para o dia a dia</h2><p>Atitudes simples ajudam a manter suas informações e seu dinheiro protegidos.</p></div>
+        <div class="card-grid tips-grid" id="tipsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="container quiz-layout">
+        <div class="quiz-intro"><span class="eyebrow">APRENDA NA PRÁTICA</span><h2>Teste seus conhecimentos</h2><p>Responda às perguntas com calma. Errar faz parte do aprendizado — cada resposta traz uma dica importante.</p><div class="quiz-decoration" aria-hidden="true">🧠</div></div>
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-top"><span id="quizProgress">Pergunta 1 de 5</span><span class="progress-track"><span id="progressFill"></span></span></div>
+          <h3 id="quizQuestion"></h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback" aria-live="polite" hidden></div>
+          <div class="quiz-actions"><button class="button button-primary" id="quizNext" disabled>Próxima pergunta</button></div>
+          <div class="quiz-result" id="quizResult" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="direitos">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">VOCÊ TEM DIREITOS</span><h2>Seus direitos na internet</h2><p>Conhecer seus direitos ajuda você a fazer escolhas e buscar ajuda quando necessário.</p></div>
+        <div class="card-grid law-grid">
+          <article class="law-card"><div class="law-icon">🔐</div><span class="law-tag">Lei nº 13.709/2018</span><h3>LGPD</h3><p>A Lei Geral de Proteção de Dados estabelece regras para o uso de dados pessoais. Você pode, entre outros direitos, pedir acesso e correção de dados e, em situações previstas na lei, solicitar sua eliminação.</p><button class="text-button" data-law="lgpd">Conheça seus direitos <span>→</span></button></article>
+          <article class="law-card"><div class="law-icon">🌐</div><span class="law-tag">Lei nº 12.965/2014</span><h3>Marco Civil da Internet</h3><p>Define princípios, garantias, direitos e deveres para o uso da internet no Brasil, incluindo proteção da privacidade e dos dados pessoais.</p><button class="text-button" data-law="marco">Conheça seus direitos <span>→</span></button></article>
+          <article class="law-card"><div class="law-icon">🛍️</div><span class="law-tag">Lei nº 8.078/1990</span><h3>Código de Defesa do Consumidor</h3><p>Protege consumidores também nas relações de consumo pela internet. Em determinadas compras feitas fora do estabelecimento comercial, existe direito de arrependimento em até sete dias, conforme a lei.</p><button class="text-button" data-law="cdc">Conheça seus direitos <span>→</span></button></article>
+        </div>
+        <p class="legal-note">As informações são educativas e resumidas. A aplicação de cada direito depende das circunstâncias do caso. Consulte o texto oficial das leis.</p>
+      </div>
+    </section>
+
+    <section class="section help-section" id="canais">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">ONDE BUSCAR AJUDA</span><h2>Você pode contar com estes canais</h2><p>Procure sempre os canais oficiais. Não use telefones ou links enviados por desconhecidos.</p></div>
+        <div class="help-list">
+          <article class="help-item"><span>🏦</span><div><h3>Seu banco ou instituição financeira</h3><p>Entre em contato pelo aplicativo oficial, pelo telefone do cartão ou pelo site digitado por você.</p></div></article>
+          <article class="help-item"><span>👮</span><div><h3>Polícia Civil</h3><p>Registre um boletim de ocorrência. Consulte os canais oficiais da Polícia Civil do seu estado.</p></div></article>
+          <article class="help-item"><span>⚖️</span><div><h3>Procon</h3><p>Procure o Procon da sua cidade ou estado para orientações sobre direitos do consumidor.</p><a href="https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor" target="_blank" rel="noopener noreferrer">Acessar informações oficiais <span>↗</span></a></div></article>
+          <article class="help-item"><span>🧾</span><div><h3>Consumidor.gov.br</h3><p>Plataforma pública para registrar reclamações e buscar solução com empresas participantes.</p><a href="https://www.consumidor.gov.br/" target="_blank" rel="noopener noreferrer">Acessar Consumidor.gov.br <span>↗</span></a></div></article>
+          <article class="help-item"><span>🔏</span><div><h3>ANPD</h3><p>Consulte informações sobre proteção de dados pessoais e atuação da Autoridade Nacional de Proteção de Dados.</p><a href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener noreferrer">Acessar site da ANPD <span>↗</span></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre"><div class="container about-inner"><div class="about-mark" aria-hidden="true">🛡️</div><div><span class="eyebrow light">SOBRE O PROJETO</span><h2>Conhecimento para navegar com mais tranquilidade.</h2><p>Segurança Digital para a Melhor Idade é um projeto educativo que busca tornar a internet mais compreensível e segura para todos. A informação é uma aliada importante: compartilhe estas orientações com quem você gosta.</p></div></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand brand-footer" href="#inicio"><span class="brand-mark">🛡️</span><span><strong>Segurança Digital</strong><small>Informação que protege</small></span></a><p>Este projeto tem finalidade educativa e busca ajudar pessoas a utilizarem a internet com mais segurança. Nunca compartilhe suas senhas, códigos de autenticação ou informações bancárias com desconhecidos.</p></div>
+      <div><h3>Navegue</h3><a href="#golpes">Golpes digitais</a><a href="#dicas">Dicas de segurança</a><a href="#quiz">Teste seus conhecimentos</a><a href="#direitos">Seus direitos</a></div>
+      <div><h3>Fontes oficiais</h3><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener noreferrer">Lei Geral de Proteção de Dados ↗</a><a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm" target="_blank" rel="noopener noreferrer">Marco Civil da Internet ↗</a><a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener noreferrer">Código de Defesa do Consumidor ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Segurança Digital para a Melhor Idade</span><a href="#inicio">Voltar ao início ↑</a></div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
+
+  <div class="modal-backdrop" id="emergencyModal" hidden>
+    <section class="modal-dialog emergency-dialog" role="dialog" aria-modal="true" aria-labelledby="emergencyTitle" aria-describedby="emergencyDescription" tabindex="-1">
+      <button class="modal-close" data-close-modal aria-label="Fechar janela">✕</button>
+      <div class="modal-symbol" aria-hidden="true">🆘</div>
+      <span class="eyebrow">ORIENTAÇÃO IMEDIATA</span>
+      <h2 id="emergencyTitle">Calma! Vamos ajudar você.</h2>
+      <p id="emergencyDescription">Se você acredita que caiu em um golpe ou recebeu uma mensagem suspeita, siga estas orientações.</p>
+      <ol class="emergency-steps">
+        <li><strong>PARE!</strong> Não clique em outros links e não faça novas transferências.</li>
+        <li><strong>NÃO COMPARTILHE</strong> informações pessoais, senhas ou códigos.</li>
+        <li><strong>PEÇA APOIO</strong> a alguém de sua confiança.</li>
+        <li><strong>FALE COM SEU BANCO</strong> usando exclusivamente os canais oficiais.</li>
+        <li><strong>PROTEJA SUAS CONTAS</strong> e bloqueie cartões ou acessos comprometidos, se necessário.</li>
+        <li><strong>REGISTRE A OCORRÊNCIA</strong> junto à Polícia Civil, se houve fraude.</li>
+      </ol>
+      <div class="pix-alert"><strong>Fez um Pix para um golpista?</strong><p>Entre em contato imediatamente com seu banco pelos canais oficiais e peça a análise da transação pelo Mecanismo Especial de Devolução (MED), quando aplicável. O MED não garante a devolução do dinheiro, mas permite que o caso seja analisado conforme as regras do Banco Central.</p></div>
+      <div class="modal-actions"><button class="button button-primary" data-close-modal>Entendi, obrigado!</button><button class="button button-outline" id="moreHelp">Preciso de mais orientações</button></div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="infoModal" hidden>
+    <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="infoTitle" tabindex="-1">
+      <button class="modal-close" data-close-modal aria-label="Fechar janela">✕</button>
+      <span class="eyebrow">SAIBA MAIS</span><h2 id="infoTitle"></h2><div id="infoContent" class="info-content"></div>
+      <button class="button button-primary" data-close-modal>Fechar</button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
